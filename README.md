@@ -33,3 +33,7 @@ function preexec() { stt_tab "${PWD##*/} · $1" }
 ## oh-my-zsh
 
 [default .zshrc](https://github.com/ohmyzsh/ohmyzsh/blob/master/templates/zshrc.zsh-template)
+
+## PowerShell
+
+On Windows, run `./install-powershell.ps1`. It installs the posh-git and git-aliases modules (oh-my-zsh git plugin aliases such as `gst` and `gds`), and writes `$PROFILE` as a one-line stub that dot-sources `pwfisher-profile.ps1`.
