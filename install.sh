@@ -6,7 +6,7 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 brew install colordiff
 
 # Install nvm
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | PROFILE=/dev/null bash
 
 # Install custom .zprofile
 #if [[ -e ~/.zprofile && ! -e ~/.zprofile.pre-pwfisher-dotfiles ]]; then
