@@ -1,0 +1,19 @@
+{
+  "askUserQuestionTimeout": "never",
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
+  "autoUpdatesChannel": "latest",
+  "editorMode": "normal",
+  "permissions": {
+    "allow": [
+      "Read(~/.claude/memory/**)",
+      "Read(~/.claude/projects/**/memory/**)"
+    ],
+    "defaultMode": "auto"
+  },
+  "switchModelsOnFlag": false,
+  "theme": "dark"
+}

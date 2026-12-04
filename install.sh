@@ -45,6 +45,7 @@ for x (aliases node path terminal-titles yarn)
 # Install global Claude config
 mkdir -p ~/.claude
 ln -sf "$PWD/.claude/CLAUDE.md" ~/.claude/CLAUDE.md
+ln -sf "$PWD/.claude/settings.json" ~/.claude/settings.json
 
 # Symlink Claude's global memory dir so new files Claude writes land in the repo.
 # If a real directory already exists (e.g. Claude Code ran before this script),

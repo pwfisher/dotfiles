@@ -36,9 +36,9 @@ function preexec() { stt_tab "${PWD##*/} · $1" }
 
 ## Claude Code
 
-`install.sh` links `~/.claude/CLAUDE.md` and `~/.claude/memory/` (general memory) into this repo. This repo is public: org-specific memory lives in that org's private dotfiles.
+`install.sh` links `~/.claude/CLAUDE.md`, `~/.claude/settings.json` and `~/.claude/memory/` (general memory) into this repo. This repo is public: org-specific memory lives in that org's private dotfiles.
 
-On Windows, run `./install-claude.ps1` instead. It creates a junction for `~/.claude/memory`, and links `~/.claude/CLAUDE.md` with a symlink, or with an `@import` stub when symlinks need admin.
+On Windows, run `./install-claude.ps1` instead. It creates a junction for `~/.claude/memory`, and links `~/.claude/CLAUDE.md` and `~/.claude/settings.json` with symlinks. When symlinks need admin, `CLAUDE.md` becomes an `@import` stub and `settings.json` a hard link.
 
 ## PowerShell
 
