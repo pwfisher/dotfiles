@@ -34,6 +34,12 @@ function preexec() { stt_tab "${PWD##*/} · $1" }
 
 [default .zshrc](https://github.com/ohmyzsh/ohmyzsh/blob/master/templates/zshrc.zsh-template)
 
+## Claude Code
+
+`install.sh` links `~/.claude/CLAUDE.md` and `~/.claude/memory/` (general memory) into this repo. This repo is public: org-specific memory lives in that org's private dotfiles.
+
+On Windows, run `./install-claude.ps1` instead. It creates a junction for `~/.claude/memory`, and links `~/.claude/CLAUDE.md` with a symlink, or with an `@import` stub when symlinks need admin.
+
 ## PowerShell
 
 On Windows, run `./install-powershell.ps1`. It installs the posh-git and git-aliases modules (oh-my-zsh git plugin aliases such as `gst` and `gds`), and writes `$PROFILE` as a one-line stub that dot-sources `pwfisher-profile.ps1`.

@@ -46,5 +46,21 @@ for x (aliases node path terminal-titles yarn)
 mkdir -p ~/.claude
 ln -sf "$PWD/.claude/CLAUDE.md" ~/.claude/CLAUDE.md
 
+# Symlink Claude's global memory dir so new files Claude writes land in the repo.
+# If a real directory already exists (e.g. Claude Code ran before this script),
+# back it up so we don't clobber memories written on this machine.
+if [[ -L ~/.claude/memory ]] || [[ ! -e ~/.claude/memory ]]; then
+  ln -sfn "$PWD/.claude/memory" ~/.claude/memory
+elif [[ -d ~/.claude/memory ]]; then
+  backup=~/.claude/memory.bak.$(date +%Y%m%d-%H%M%S)
+  echo "Existing ~/.claude/memory found; backing up to $backup"
+  mv ~/.claude/memory "$backup"
+  ln -sfn "$PWD/.claude/memory" ~/.claude/memory
+  echo "  → review $backup and merge anything worth keeping into $PWD/.claude/memory/"
+else
+  echo "ERROR: ~/.claude/memory exists but is neither a symlink nor a directory; aborting"
+  exit 1
+fi
+
 # Success
 echo "pwfisher dotfiles installed"
