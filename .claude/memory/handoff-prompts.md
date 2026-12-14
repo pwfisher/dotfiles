@@ -10,4 +10,4 @@ When Patrick starts a ticket in a fresh session, "let's work on ABC-123" is the 
 
 **How to apply:** if a new agent would lack something, fix it at the source: update the ticket (current state), save reusable know-how to memory, or put project conventions in the project's tracking doc. Offer a handoff prompt only for something that has no such home, and keep it to that.
 
-**Running a handoff skill:** before proposing an item, check whether the ticket's links (blockers, the tickets it blocks, related tickets), the code or a linked ticket's text already holds it. If so, drop it. When nothing is left, say so and write nothing. Patrick, on a handoff that proposed several notes all findable through links: "I don't think your suggestions add value".
+**Running a handoff skill:** before proposing an item, check whether the ticket's links (blockers, the tickets it blocks, related tickets), the code or a linked ticket's text already holds it. If so, drop it. When nothing is left, say so and write nothing.

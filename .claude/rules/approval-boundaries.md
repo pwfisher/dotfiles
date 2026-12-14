@@ -11,7 +11,7 @@ Show the exact wording and get explicit approval before commits, pushes, opening
 ## Don't ask: reversible next steps
 When your analysis has established the next step and it is read-only or trivially reversible, take it and state the assumption in one line. Before writing `needs input:`, ask what the worst outcome of proceeding is; "a read-only command runs again" or "a poller waits longer" is not a reason to stop. Ask only for the actions above, or when two readings give materially different work.
 
-**Why:** Patrick counted a task failed when Claude stopped to ask whether to relaunch a timed-out read-only poller with a longer timeout; the ask handed back a decision he had delegated.
+**Why:** asking about a step Patrick has delegated hands the decision back to him; he counts that as a failed task.
 
 ## Don't wait for consensus
 On far-reaching design work, when Patrick is highly confident he decides and accepts the risk of rework. Don't advise holding a decision until a stakeholder replies, and write records as decided, never "Status: for sign-off" or "pending approval". Flag a real risk once, as information, then proceed. Outward wording still gets shown first.

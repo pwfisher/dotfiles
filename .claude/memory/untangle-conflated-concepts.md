@@ -16,6 +16,6 @@ Never allow a misnomer. When a name doesn't describe what the code computes, the
 2. Make each value mean exactly one concept; rename or rewrite at the source, not with a workaround in the caller.
 3. When classifying readers, ask which concept each one actually needs. Don't route one concept through another's helper.
 
-**Why:** Claude once kept a phase check standing in for a sale outcome, then proposed making display data carry the outcome. Patrick: "never allow misnomers, rather untangle conflation by clarifying your logic." The fix was a separate function for the outcome and the phase function meaning only the phase.
+**Why:** a value standing in for another concept spreads, as each change on top makes more data carry the wrong meaning. Patrick: "never allow misnomers, rather untangle conflation by clarifying your logic."
 
 Related: [[ask-before-extrapolating-spec-behavior]], [[avoid-indirection]].

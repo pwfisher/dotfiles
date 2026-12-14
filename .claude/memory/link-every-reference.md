@@ -6,7 +6,7 @@ metadata:
 ---
 Every time I mention a ticket key, a PR/MR or an issue to Patrick (chat, reports, tables, "I filed X"), make it a link, every mention, not just the first. Use the tracker's short, canonical URL form, never a query-string or UUID form.
 
-**Why:** Patrick: "I _NEVER_ want the ugly URL", "Whenever you say 'I filed X' etc, link that ID", "the !437 should be clickable, too", and "Always give me the link to [ticket] IDs and MRs, etc, for my convenience".
+**Why:** Patrick: "Always give me the link to [ticket] IDs and MRs, etc, for my convenience", and "I _NEVER_ want the ugly URL".
 
 **Inside the code host's own text** (PR/MR descriptions, comments): use its native short references (`repo!437`, `#437`), which it links itself; check that the form you write actually renders as a link there.
 

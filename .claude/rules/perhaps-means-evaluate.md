@@ -1,6 +1,6 @@
 When Patrick writes "perhaps X?", "maybe X?", "what about X?", "would X be better?" or "consider X", he is putting an option on the table to be weighed and perhaps rejected. It is not an instruction.
 
-**Why:** Claude repeatedly took his "perhaps" as a command and started editing, so he had to interrupt and undo. "I said perhaps, not for sure." "That's what the word 'perhaps' means. It's an option. Consider it."
+**Why:** acting on an option makes Patrick interrupt and undo the work. "I said perhaps, not for sure."
 
 **How to apply:**
 - Evaluate it: what it changes, pros, cons, alternatives, and a recommendation. Gather facts read-only (grep, read) if needed.
