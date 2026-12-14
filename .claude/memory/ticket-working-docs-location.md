@@ -1,10 +1,10 @@
 ---
 name: ticket-working-docs-location
-description: Per-ticket working docs go in {workspace}/{KEY}-{descriptor}.md, not memory; tickets attach files, never cite local paths
+description: Per-ticket working docs go in {workspace}/tickets/{KEY}-{descriptor}.md, not memory; tickets attach files, never cite local paths
 metadata:
   type: feedback
 ---
-Notes, plans, breakdowns and decision records for one ticket or epic go in `{workspace}/{KEY}-{descriptor}.md` (or an epic folder like `{workspace}/{EPIC}/`), where `{workspace}` is the folder that holds the org's repos. Not in memory.
+Notes, plans, breakdowns and decision records for one ticket or epic go in `{workspace}/tickets/{KEY}-{descriptor}.md` (or an epic folder like `{workspace}/tickets/{EPIC}/`), where `{workspace}` is the folder that holds the org's repos. Not in memory.
 
 **Why:** memory is for what shapes work across many sessions. A ticket's decisions aren't global, mostly duplicate the ticket, and carry `file:line` references that rot; a memory gets silently trusted, a doc gets read with fresh eyes.
 

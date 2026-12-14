@@ -3,7 +3,7 @@
 - [Developer first on open questions](developer-first-for-open-questions.md) — Patrick decides product questions too; never lead with Ask the PO
 - [Ask before extrapolating spec behavior](ask-before-extrapolating-spec-behavior.md) — behavior the ticket/design doesn't settle is Patrick's call; ask before building
 - [Avoid worktrees](avoid-worktrees.md) — work in Patrick's checkout; when he asks, sibling folder `{repo}-{KEY}`
-- [Ticket working docs](ticket-working-docs-location.md) — `{workspace}/{KEY}-*.md`; attach to the ticket, never cite paths
+- [Ticket working docs](ticket-working-docs-location.md) — `{workspace}/tickets/{KEY}-*.md`; attach to the ticket, never cite paths
 - [Current state, not history](write-current-state-not-history.md) — rewrite in place; no dates or "used to"
 - [Unstarted tickets: update, don't comment](update-unstarted-tickets-not-comments.md) — before work begins, edit the description in place
 - [Skill edits stay general](skill-edits-stay-general.md) — no one-ticket rules
