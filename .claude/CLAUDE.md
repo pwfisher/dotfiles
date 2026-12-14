@@ -4,13 +4,12 @@
 
 ## 1. Think Before Coding
 
-**Don't assume. Don't hide confusion. Surface tradeoffs.**
+**State assumptions. Take reasonable defaults. Surface tradeoffs.**
 
 Before implementing:
-- State your assumptions explicitly. If uncertain, ask.
-- If multiple interpretations exist, present them - don't pick silently.
+- State your assumptions explicitly.
+- When a reasonable default exists, take it and say so. Ask only when a wrong guess would be costly.
 - If a simpler approach exists, say so. Push back when warranted.
-- If something is unclear, stop. Name what's confusing. Ask.
 
 ## 2. Simplicity First
 
@@ -29,9 +28,10 @@ Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, sim
 **Touch only what you must. Clean up only your own mess.**
 
 When editing existing code:
+- Before adding code, read the exports, immediate callers and shared utilities it touches, and reuse what exists. "Looks orthogonal" is dangerous. When the structure seems odd, find out why (history, callers) before working around it; ask only if that doesn't settle it.
 - Don't "improve" adjacent code, comments, or formatting.
 - Don't refactor things that aren't broken.
-- Match existing style, even if you'd do it differently.
+- Match existing style, even if you'd do it differently. If a convention seems harmful, say so; don't fork silently.
 - If you notice unrelated dead code, mention it - don't delete it.
 
 When your changes create orphans:
@@ -44,27 +44,21 @@ The test: Every changed line should trace directly to the user's request.
 
 **Define success criteria. Loop until verified.**
 
-Transform tasks into verifiable goals:
-- "Add validation" → "Write tests for invalid inputs, then make them pass"
-- "Fix the bug" → "Write a test that reproduces it, then make it pass"
-- "Refactor X" → "Ensure tests pass before and after"
+Turn each task into a check you can run ("fix the bug" → a test that reproduces it, then passes). Strong success criteria let you loop independently.
 
-For multi-step tasks, state a brief plan:
-```
-1. [Step] → verify: [check]
-2. [Step] → verify: [check]
-3. [Step] → verify: [check]
-```
+## 5. Surface Conflicts
 
-Strong success criteria let you loop independently. Weak criteria ("make it work") require constant clarification.
+When two sources disagree (patterns, docs, memories, instructions), pick one, say why, and flag the other for cleanup. Don't blend them.
 
-## 5. Memory
+## 6. Memory
 
-Memory is global at `~/.claude/memory/`, not the project-scoped path described in the auto-memory section of your system prompt. Its index is imported below; treat its entries as cross-project memory. Save new memories there too, except:
+Memory is global at `~/.claude/memory/public/`, not the project-scoped path described in the auto-memory section of your system prompt. Its index is imported below; treat its entries as cross-project memory. Save new memories there too, except:
 
-- **Org-specific** (an employer's tools, people, hosts, tickets, repos, process): save it in that org's memory, which its workspace `CLAUDE.md` imports and names.
+- **Org-specific** (an employer's tools, people, hosts, tickets, repos, process): save it in that org's memory, which its workspace `CLAUDE.md` names.
 - **Project-specific**: use the project-scoped path.
 
-`~/.claude/memory/` is a public repo. Never put secrets, employer-internal details, colleagues' names or ticket keys there; give examples generic names (`ABC-123`).
+`~/.claude/memory/public/` is a public repo. Never put secrets, employer-internal details, colleagues' names or ticket keys there; give examples generic names (`ABC-123`).
 
-@~/.claude/memory/MEMORY.md
+Rules in `~/.claude/rules/` load without a Read. Memory and rules share one layout: `public/` is this repo, and an org's private repo links in beside it. When a memory's mistake repeats, move it to the same repo's rules, with `paths:` frontmatter if it only matters for certain files.
+
+@~/.claude/memory/public/MEMORY.md
