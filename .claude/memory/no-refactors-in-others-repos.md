@@ -4,7 +4,7 @@ description: In a repo another person or team owns, propose no refactor or clean
 metadata:
   type: feedback
 ---
-In a repo another person or team owns, don't propose refactor or cleanup follow-ups (renames, shared helpers, consolidating checks), even when a review suggests them. Make the change the ticket needs and stop there.
+In code or a skill another person or team owns, don't propose refactor or cleanup follow-ups (renames, shared helpers, consolidating checks), even when a review suggests them, and don't add behavior the original lacked. Make the change the ticket needs, or the minimum a migration forces, and stop there; suggest the rest to the owner.
 
 **Why:** Patrick doesn't deeply refactor code his team doesn't own; that's the owner's call and the owner's backlog.
 

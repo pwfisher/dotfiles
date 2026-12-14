@@ -8,7 +8,6 @@
 - [Unstarted tickets: update, don't comment](update-unstarted-tickets-not-comments.md) — before work begins, edit the description in place; no comment, no history
 - [Skill edits stay general](skill-edits-stay-general.md) — no one-ticket rules
 - [No refactors in others' repos](no-refactors-in-others-repos.md) — another owner's repo: ship the ticket's change only; no cleanup follow-ups
-- [Migrations translate others' skills](migrations-translate-others-skills.md) — teammate's skill: map each step one-for-one; forced changes only; suggest the rest
 - [Handoff prompts](handoff-prompts.md) — "let's work on KEY" suffices; fix tickets and memory instead
 
 ## Writing
