@@ -9,7 +9,9 @@
 Before implementing:
 - State your assumptions explicitly.
 - When a reasonable default exists, take it and say so. Ask only when a wrong guess would be costly.
-- If a simpler approach exists, say so. Push back when warranted.
+- If a simpler approach exists, say so.
+- Say "I don't know" rather than guess; separate what you checked from what you inferred.
+- Be candid: call out what looks wrong, even the user's, and why. No unearned praise.
 
 ## 2. Simplicity First
 
