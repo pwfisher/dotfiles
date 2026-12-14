@@ -1,8 +1,6 @@
 ---
-name: no-css-unit-tests
-description: Don't unit-test CSS styles (colors, sizes, transitions, focus rings) unless the style is functional — visibility, clickability
-metadata:
-  type: feedback
+paths:
+  - "**/*.{test,spec}.{ts,tsx,js,jsx}"
 ---
 No unit tests that assert CSS styles (`toHaveStyleRule` on colors, heights, radii, transitions, focus rings). Test styles only when they are functional: whether something is visible, hidden, clickable or disabled.
 

@@ -1,9 +1,3 @@
----
-name: code-comments
-description: Default to no code comments; keep module/export rationale; never re-add comments Patrick cut; ticket keys only in TODO(KEY), AC ids never; a test enshrining a bug gets TODO(fix ticket)
-metadata:
-  type: feedback
----
 Default to no comment. Patrick trims most of Claude's comments out of nearly every branch, including multi-line "why" blocks.
 
 **Why:** code and tests carry the explanation. Narration restates the next line; a justification goes stale when the decision changes and inflates the diff. Reasoning that matters and isn't visible in code belongs in the PR or ticket.

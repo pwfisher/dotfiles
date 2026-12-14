@@ -3,7 +3,8 @@
 #   ~/.claude/CLAUDE.md      symlink if allowed, else a one-line stub importing the repo copy
 #   ~/.claude/settings.json  symlink if allowed, else a hard link (an app that rewrites
 #                            the file by replacing it breaks the link; re-run this script)
-#   ~/.claude/memory         directory junction (no admin needed)
+#   ~/.claude/memory/public  directory junction (no admin needed)
+#   ~/.claude/rules/public   directory junction (no admin needed)
 
 $repo = $PSScriptRoot
 $claude = Join-Path $HOME '.claude'
@@ -39,15 +40,19 @@ try {
   "Hard-linked $settings (symlinks need admin or Developer Mode)"
 }
 
-$mem = Join-Path $claude 'memory'
-$memSrc = Join-Path $repo '.claude\memory'
-$item = Get-Item $mem -Force -ErrorAction SilentlyContinue
-if ($item -and $item.LinkType) {
-  $item.Delete()
-} elseif ($item) {
-  $backup = "$mem.bak.$(Get-Date -Format yyyyMMdd-HHmmss)"
-  Move-Item $mem $backup
-  "Existing $mem backed up to $backup; merge anything worth keeping into $memSrc"
+# Link this repo's memory and rules as ~/.claude/{memory,rules}/public. Both stay
+# real directories so an org's private dotfiles can link theirs beside public.
+foreach ($d in 'memory', 'rules') {
+  $dir = Join-Path $claude $d
+  $item = Get-Item $dir -Force -ErrorAction SilentlyContinue
+  if ($item -and $item.LinkType) { $item.Delete() }  # older install linked the whole dir
+  New-Item -ItemType Directory -Force $dir | Out-Null
+  $link = Join-Path $dir 'public'
+  $src = Join-Path $repo ".claude\$d"
+  $item = Get-Item $link -Force -ErrorAction SilentlyContinue
+  if ($item) { $item.Delete() }
+  New-Item -ItemType Junction -Path $link -Target $src | Out-Null
+  "Linked $link -> $src"
 }
-New-Item -ItemType Junction -Path $mem -Target $memSrc | Out-Null
-"Linked $mem -> $memSrc"
+$old = Get-Item (Join-Path $claude 'rules\general') -Force -ErrorAction SilentlyContinue
+if ($old) { $old.Delete() }  # older name for public

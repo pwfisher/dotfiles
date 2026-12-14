@@ -1,8 +1,6 @@
 ---
-name: data-names-follow-target-convention
-description: A field named in a spec or by Patrick (purchasingPhase) names the data; use the target's casing convention (e.g. snake_case analytics props)
-metadata:
-  type: feedback
+paths:
+  - "**/*.{ts,tsx,js,jsx,mjs,cjs}"
 ---
 When a spec or Patrick names a value to pass ("pass purchasingPhase"), that is the data's canonical name, not the literal key. Use the destination's convention: if analytics event properties are snake_case, it's `purchasing_phase`, beside `listing_id`.
 

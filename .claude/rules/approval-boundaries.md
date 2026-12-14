@@ -1,9 +1,3 @@
----
-name: approval-boundaries
-description: When to ask and when to act; outward or billed actions need approval of exact wording and an approval covers only what it names; chat messages are drafts only; reversible steps and confident decisions don't wait
-metadata:
-  type: feedback
----
 ## Ask first: outward, durable or billed actions
 Show the exact wording and get explicit approval before commits, pushes, opening a PR/MR (title + full description), PR/MR/ticket description edits, review replies, tracker notes and comments, chat messages.
 

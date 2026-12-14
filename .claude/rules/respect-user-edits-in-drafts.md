@@ -1,9 +1,3 @@
----
-name: respect-user-edits-in-drafts
-description: When Patrick edits a draft file Claude also edits, his edits win; re-read from disk before every edit, change only targeted spans, and ask before touching anything he changed
-metadata:
-  type: feedback
----
 Patrick edits draft files directly (ticket drafts, PR descriptions, chat text) while Claude is still working on them. His edits are authoritative.
 
 **Why:** he once deleted a sentence from a ticket draft three times, and Claude's edits brought it back each time. He had to say "Don't override my edits without asking."

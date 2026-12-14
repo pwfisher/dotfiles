@@ -1,8 +1,6 @@
 ---
-name: test-stubs
-description: Stub a test's heavy child only with a trivial stub, and don't comment why it's stubbed
-metadata:
-  type: feedback
+paths:
+  - "**/*.{test,spec}.{ts,tsx,js,jsx}"
 ---
 A stub for speed must be trivial: a sentinel `<div data-testid>`, `null`, or a prop-reflecting one-liner. If keeping tests green needs the stub to reproduce the child's behavior (wired inputs, selection state, callbacks, toggles), don't stub it; it is the test's integration surface.
 

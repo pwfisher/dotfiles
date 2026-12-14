@@ -1,8 +1,6 @@
 ---
-name: test-each-typed-objects
-description: Jest it.each tables use typed object rows (it.each<{ … }>) with $name titles, not positional tuples
-metadata:
-  type: feedback
+paths:
+  - "**/*.{test,spec}.{ts,tsx,js,jsx}"
 ---
 
 Write Jest `it.each` / `describe.each` tables as typed object rows: `it.each<{ activePhase: PurchasingPhase; flag: 'on' | 'off'; saleKind: SaleKind }>([{ … }, …])('during a $activePhase phase …', ({ activePhase, flag, saleKind }) => …)`. Not positional tuples with `as const` and `%s`.

@@ -1,8 +1,7 @@
 ---
-name: locale-strings-per-feature
-description: Keep each locale string under the feature key that uses it; duplicate identical copy rather than hoisting to a shared parent key
-metadata:
-  type: feedback
+paths:
+  - "**/*.{ts,tsx,js,jsx,mjs,cjs}"
+  - "**/*.json"
 ---
 Every user-facing string lives under its feature's key (`actionPanel.downloadManifest.noManifest`, not `actionPanel.noManifest`). Two features showing the same words each get their own key.
 

@@ -20,5 +20,5 @@ Restart to load it. Old cache dirs are harmless.
 - Don't run a marketplace repo's own install script that symlinks plugin skills into `~/.claude/skills`; that double-registers them.
 
 ## Config sources
-**`pwfisher/dotfiles`** (public): installs `~/.claude/CLAUDE.md` and `~/.claude/memory/` (general memory). Never save secrets, employer-internal hosts, people or ticket details here.
-Org-specific config (workspace CLAUDE.md, org memory, settings, MCP setup) lives in that org's private dotfiles repo.
+**`pwfisher/dotfiles`** (public): installs `~/.claude/CLAUDE.md`, `~/.claude/memory/public/` and `~/.claude/rules/public/`. Never save secrets, employer-internal hosts, people or ticket details here.
+Org-specific config (workspace CLAUDE.md, org memory and rules, settings, MCP setup) lives in that org's private dotfiles repo, linked beside `public/`.

@@ -1,8 +1,6 @@
 ---
-name: typescript-style
-description: TS/JS hard rules; no `as unknown as`, no loose equality, named exports over default, time comparisons read in time order
-metadata:
-  type: feedback
+paths:
+  - "**/*.{ts,tsx,js,jsx,mjs,cjs}"
 ---
 - **Never `as unknown as X`**, tests included. Build properly typed values: spread a real typed fixture (`satisfies MyType`) and override fields typed against the real types. A single `as X` is tolerable.
 - **Never `!=` or `==`.** Use `!==`/`===`, or a truthy/`!!` check when that's the intent (`showSpaces && !!count`; `!!x` also stops JSX rendering a stray `0`). Fix loose equality you carry over when porting.

@@ -1,10 +1,4 @@
----
-name: writing-style
-description: Prose rules for everything Claude writes for Patrick; US spelling, no "genuinely", no negative clauses, no walls of text, no pleasantries to bots
-metadata:
-  type: feedback
----
-Applies to code comments, tickets, AC, PRs, commits, chat messages, docs and replies.
+Applies to all external communication, including code comments, tickets, AC, PRs, commits, chat messages, docs and replies.
 
 - **US English.** `color`, `behavior`, `centered`, `-ize`, `canceled`/`labeled`/`modeled`, `defense`/`license`. Watch doubled consonants (`portalled`, `signalling`, `travelled`); reword if the US form reads awkwardly. Identifiers keep their spelling (`light_grey` tokens stay). Don't rewrite pre-existing text you aren't already changing.
 - **No "genuinely"/"genuine" as an intensifier.** Patrick calls it an obnoxious Claudeism. Say the plain thing; use "real" only where contrast with "apparent" matters.

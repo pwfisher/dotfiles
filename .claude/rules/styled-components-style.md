@@ -1,8 +1,6 @@
 ---
-name: styled-components-style
-description: styled-components conventions; (o) => o.$x interpolations, gap over child margins
-metadata:
-  type: feedback
+paths:
+  - "**/*.{ts,tsx,js,jsx,mjs,cjs}"
 ---
 - **One-line prop interpolations take a single object param:** `${(o) => (o.$flush ? '0' : '1rem')}`, not `({ $flush }) => …`. Also for several props. Only on lines you write or touch.
 - **Spacing between siblings: flex/grid `gap` on the container**, not child margins or per-item padding wrappers.

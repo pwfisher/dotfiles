@@ -1,9 +1,3 @@
----
-name: perhaps-means-evaluate
-description: "Perhaps X?", "what about X?", "would X be better?" are options to evaluate, not instructions; answer with pros, cons and a recommendation, and change nothing
-metadata:
-  type: feedback
----
 When Patrick writes "perhaps X?", "maybe X?", "what about X?", "would X be better?" or "consider X", he is putting an option on the table to be weighed and perhaps rejected. It is not an instruction.
 
 **Why:** Claude repeatedly took his "perhaps" as a command and started editing, so he had to interrupt and undo. "I said perhaps, not for sure." "That's what the word 'perhaps' means. It's an option. Consider it."

@@ -47,21 +47,15 @@ mkdir -p ~/.claude
 ln -sf "$PWD/.claude/CLAUDE.md" ~/.claude/CLAUDE.md
 ln -sf "$PWD/.claude/settings.json" ~/.claude/settings.json
 
-# Symlink Claude's global memory dir so new files Claude writes land in the repo.
-# If a real directory already exists (e.g. Claude Code ran before this script),
-# back it up so we don't clobber memories written on this machine.
-if [[ -L ~/.claude/memory ]] || [[ ! -e ~/.claude/memory ]]; then
-  ln -sfn "$PWD/.claude/memory" ~/.claude/memory
-elif [[ -d ~/.claude/memory ]]; then
-  backup=~/.claude/memory.bak.$(date +%Y%m%d-%H%M%S)
-  echo "Existing ~/.claude/memory found; backing up to $backup"
-  mv ~/.claude/memory "$backup"
-  ln -sfn "$PWD/.claude/memory" ~/.claude/memory
-  echo "  → review $backup and merge anything worth keeping into $PWD/.claude/memory/"
-else
-  echo "ERROR: ~/.claude/memory exists but is neither a symlink nor a directory; aborting"
-  exit 1
-fi
+# Link this repo's memory and rules as ~/.claude/{memory,rules}/public.
+# Both stay real directories so an org's private dotfiles can link theirs beside public.
+# Claude Code loads ~/.claude/rules in every project.
+for d in memory rules; do
+  [[ -L ~/.claude/$d ]] && rm ~/.claude/$d  # older install linked the whole dir
+  mkdir -p ~/.claude/$d
+  ln -sfn "$PWD/.claude/$d" ~/.claude/$d/public
+done
+rm -f ~/.claude/rules/general  # older name for public
 
 # Success
 echo "pwfisher dotfiles installed"
