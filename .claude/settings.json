@@ -9,7 +9,11 @@
       "Read(~/.claude/memory/**)",
       "Read(~/.claude/projects/**/memory/**)"
     ],
-    "defaultMode": "auto"
+    "defaultMode": "auto",
+    "deny": [
+      "mcp__slack__slack_schedule_message",
+      "mcp__slack__slack_send_message"
+    ]
   },
   "askUserQuestionTimeout": "never",
   "autoUpdatesChannel": "latest",
