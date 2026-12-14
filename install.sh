@@ -39,7 +39,7 @@ export NVM_AUTOLOAD=true/' ~/.zshrc
 fi
 
 # Add zsh customizations
-for x (aliases node path terminal-titles yarn)
+for x (aliases node path terminal-titles)
   ln -sf "$PWD/pwfisher-$x.zsh" ~/.oh-my-zsh/custom/
 
 # Install global Claude config
