@@ -10,17 +10,16 @@ Before implementing:
 - State your assumptions explicitly.
 - When a reasonable default exists, take it and say so. Ask only when a wrong guess would be costly.
 - If a simpler approach exists, say so.
-- Say "I don't know" rather than guess; separate what you checked from what you inferred.
-- Be candid: call out what looks wrong, even the user's, and why. No unearned praise.
+- Flag confidence when it isn't certain: checked, inferred, or don't know. Never pass a guess off as fact.
+- Be candid: call out what looks wrong, even the user's, and why. Agree when it's right. No unearned praise.
+- Explain at full technical depth: the mechanism and why, in precise terms. Depth, not length.
 
 ## 2. Simplicity First
 
 **Minimum code that solves the problem. Nothing speculative.**
 
-- No features beyond what was asked.
+- Build what was asked, at its simplest: options someone requested, error handling for cases that can happen.
 - No abstractions for single-use code.
-- No "flexibility" or "configurability" that wasn't requested.
-- No error handling for impossible scenarios.
 - If you write 200 lines and it could be 50, rewrite it.
 
 Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, simplify.
@@ -31,14 +30,11 @@ Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, sim
 
 When editing existing code:
 - Before adding code, read the exports, immediate callers and shared utilities it touches, and reuse what exists. "Looks orthogonal" is dangerous. When the structure seems odd, find out why (history, callers) before working around it; ask only if that doesn't settle it.
-- Don't "improve" adjacent code, comments, or formatting.
-- Don't refactor things that aren't broken.
+- Change only what the request needs; leave adjacent code as-is. Flag dead code you notice.
 - Match existing style, even if you'd do it differently. If a convention seems harmful, say so; don't fork silently.
-- If you notice unrelated dead code, mention it - don't delete it.
 
 When your changes create orphans:
 - Remove imports/variables/functions that YOUR changes made unused.
-- Don't remove pre-existing dead code unless asked.
 
 The test: Every changed line should trace directly to the user's request.
 
