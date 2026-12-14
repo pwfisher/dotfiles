@@ -1,11 +1,11 @@
 ## How to work
 - **Before showing any outward text** (PR/ticket/chat/reply), Read that channel's memory in full and check the draft against it and the writing-style rule; the index lines are reminders, not the rules
-- [Developer first on open questions](developer-first-for-open-questions.md) — Patrick decides product questions too; never "that's the PO's", never lead with Ask the PO
-- [Ask before extrapolating spec behavior](ask-before-extrapolating-spec-behavior.md) — rules the ticket/design don't settle are Patrick's call; ask before building; designs show sample states
+- [Developer first on open questions](developer-first-for-open-questions.md) — Patrick decides product questions too; never lead with Ask the PO
+- [Ask before extrapolating spec behavior](ask-before-extrapolating-spec-behavior.md) — behavior the ticket/design doesn't settle is Patrick's call; ask before building
 - [Avoid worktrees](avoid-worktrees.md) — work in Patrick's checkout; when he asks, sibling folder `{repo}-{KEY}`
 - [Ticket working docs](ticket-working-docs-location.md) — `{workspace}/{KEY}-*.md`; attach to the ticket, never cite paths
 - [Current state, not history](write-current-state-not-history.md) — rewrite in place; no dates or "used to"
-- [Unstarted tickets: update, don't comment](update-unstarted-tickets-not-comments.md) — before work begins, edit the description in place; no comment, no history
+- [Unstarted tickets: update, don't comment](update-unstarted-tickets-not-comments.md) — before work begins, edit the description in place
 - [Skill edits stay general](skill-edits-stay-general.md) — no one-ticket rules
 - [No refactors in others' repos](no-refactors-in-others-repos.md) — another owner's repo: ship the ticket's change only; no cleanup follow-ups
 - [Handoff prompts](handoff-prompts.md) — "let's work on KEY" suffices; fix tickets and memory instead
@@ -21,17 +21,17 @@
 - [Commits](commits.md) — one-line subjects, split per change, staged as-is; WIP commits never pushed
 - [Fetch before updating descriptions](fetch-before-updating-descriptions.md) — don't clobber checklist ticks
 - [Self-review before human review](self-review-before-human-review.md) — Patrick reads the full diff before anyone is asked to review
-- [Conflicts on others' branches](conflict-resolution-on-others-branches.md) — agree merge vs rebase and how the resolution is recorded before pushing
+- [Conflicts on others' branches](conflict-resolution-on-others-branches.md) — agree merge vs rebase before pushing
 - [Code review noise](code-review-noise.md) — skip formatting-only hunks
 
 ## Tickets
 - [Acceptance criteria](acceptance-criteria.md) — Setup first; skeptical pass before READY
-- [OUR standards](our-standards.md) — AC rubric named Observable, Unambiguous, Reachable; use the name, keep O-U-R order
+- [OUR standards](our-standards.md) — Observable, Unambiguous, Reachable; use the name, keep the order
 - [Ticket size limit](ticket-size-limit.md) — split 8-pointers on behavioral seams
 - [Runtime deps gate on deploys](dependency-gates-on-deploy.md) — version + environment, not Done
 
 ## Code
-- [Untangle conflated concepts](untangle-conflated-concepts.md) — no misnomers; a value from one domain standing in for another means stop, define each, fix at the source
+- [Untangle conflated concepts](untangle-conflated-concepts.md) — no misnomers; untangle two concepts at the source
 - [Redesign feature preservation](redesign-feature-preservation.md) — drop nothing silently
 - [Test runs](test-runs.md) — affected only; "validate" = four checks; full suite in background, one at a time
 
