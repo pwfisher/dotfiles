@@ -19,5 +19,8 @@
   "autoUpdatesChannel": "latest",
   "theme": "dark",
   "editorMode": "normal",
-  "switchModelsOnFlag": false
+  "switchModelsOnFlag": false,
+  "worktree": {
+    "bgIsolation": "none"
+  }
 }
