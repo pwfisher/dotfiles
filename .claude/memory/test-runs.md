@@ -14,4 +14,5 @@ While working, run tests only on the affected test files, by explicit path or su
 - **Full suite:** only for a final pre-PR check or a change too wide for targeted runs. Run it with `run_in_background: true`; blocking the session on one needs permission. Same for full builds and coverage runs.
 - **One long job at a time.** Check for a running suite before starting one; if files changed since it started, kill it and restart rather than stacking. Stacked Jest runs can crash the machine.
 - **Comment, docstring or markdown-only change: run nothing.** A mixed commit is verified for its code half only.
+- **Timeouts track the known run time:** about twice the suite's last duration (a 100 s suite gets `timeout 200`), never a round generous cap. A hung test should cost minutes, not a quarter hour. Patrick, after a `timeout 900` on a 100 s suite that had hung for 7 minutes before: "I think our suite is much smaller than that."
 - Report a suite result only after the notification arrives.
