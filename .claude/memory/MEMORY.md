@@ -9,6 +9,7 @@
 - [Skill edits stay general](skill-edits-stay-general.md) — no one-ticket rules
 - [No refactors in others' repos](no-refactors-in-others-repos.md) — another owner's repo: ship the ticket's change only; no cleanup follow-ups
 - [Match formatting when appending](match-formatting-when-appending.md) — added content takes the whole style of its surroundings; copy a neighbor's format wholesale, then verify
+- [Least surprise where unfamiliar](least-surprise-where-unfamiliar.md) — in an ecosystem Patrick doesn't know, follow its conventions and say where his choice differs
 - [Handoff prompts](handoff-prompts.md) — "let's work on KEY" suffices; fix tickets and memory instead
 
 ## Writing
