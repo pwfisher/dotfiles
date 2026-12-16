@@ -13,7 +13,7 @@
 ## Writing
 - [Link every reference](link-every-reference.md) — every ticket key, PR and issue mentioned is a link; short URL form
 - [Reports to other teams](external-team-reports.md) — behavior and repro; code pointers only with deep understanding
-- [PR descriptions](pr-descriptions.md) — bullet outline; no CI claims; checklist ticks are Patrick's
+- [PR descriptions](pr-descriptions.md) — summary with shorthand unpacked, then grouped bullets under headings; no CI claims; checklist ticks are Patrick's
 - [Review reply shape](review-reply-shape.md) — quoted finding title, bold verdict, then reasons
 
 ## Git and PRs
