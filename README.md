@@ -36,9 +36,9 @@ function preexec() { stt_tab "${PWD##*/} · $1" }
 
 ## Claude Code
 
-`install.sh` links `~/.claude/CLAUDE.md`, `~/.claude/settings.json`, `~/.claude/memory/public/` and `~/.claude/rules/public/` into this repo. This repo is public: org-specific memory and rules live in that org's private dotfiles, linked beside `public/`.
+`install.sh` links `~/.claude/CLAUDE.md`, `~/.claude/settings.json`, `~/.claude/memory/public/` and `~/.claude/rules/public/` into this repo, and each of its skills into `~/.claude/skills/`. This repo is public: org-specific memory and rules live in that org's private dotfiles, linked beside `public/`.
 
-On Windows, run `./install-claude.ps1` instead. It creates junctions for `~/.claude/memory/public` and `~/.claude/rules/public`, and links `~/.claude/CLAUDE.md` and `~/.claude/settings.json` with symlinks. When symlinks need admin, `CLAUDE.md` becomes an `@import` stub and `settings.json` a hard link.
+On Windows, run `./install-claude.ps1` instead. It creates junctions for `~/.claude/memory/public`, `~/.claude/rules/public` and each skill in `~/.claude/skills`, and links `~/.claude/CLAUDE.md` and `~/.claude/settings.json` with symlinks. When symlinks need admin, `CLAUDE.md` becomes an `@import` stub and `settings.json` a hard link.
 
 ## PowerShell
 

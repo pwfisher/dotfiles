@@ -5,6 +5,7 @@
 #                            the file by replacing it breaks the link; re-run this script)
 #   ~/.claude/memory/public  directory junction (no admin needed)
 #   ~/.claude/rules/public   directory junction (no admin needed)
+#   ~/.claude/skills/<name>  directory junction per skill (no admin needed)
 
 $repo = $PSScriptRoot
 $claude = Join-Path $HOME '.claude'
@@ -56,3 +57,17 @@ foreach ($d in 'memory', 'rules') {
 }
 $old = Get-Item (Join-Path $claude 'rules\general') -Force -ErrorAction SilentlyContinue
 if ($old) { $old.Delete() }  # older name for public
+
+# Link each of this repo's skills into ~/.claude/skills. Claude Code finds skills
+# only one level down, and the Claude app keeps its own folders there too.
+$skills = Join-Path $claude 'skills'
+$item = Get-Item $skills -Force -ErrorAction SilentlyContinue
+if ($item -and $item.LinkType) { $item.Delete() }  # an install that linked the whole dir
+New-Item -ItemType Directory -Force $skills | Out-Null
+foreach ($s in Get-ChildItem -Directory (Join-Path $repo '.claude\skills')) {
+  $link = Join-Path $skills $s.Name
+  $item = Get-Item $link -Force -ErrorAction SilentlyContinue
+  if ($item) { $item.Delete() }
+  New-Item -ItemType Junction -Path $link -Target $s.FullName | Out-Null
+  "Linked $link -> $($s.FullName)"
+}

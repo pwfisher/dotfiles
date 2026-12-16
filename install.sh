@@ -57,5 +57,13 @@ for d in memory rules; do
 done
 rm -f ~/.claude/rules/general  # older name for public
 
+# Link each of this repo's skills into ~/.claude/skills. Claude Code finds skills
+# only one level down, and the Claude app keeps its own folders there too.
+[[ -L ~/.claude/skills ]] && rm ~/.claude/skills  # an install that linked the whole dir
+mkdir -p ~/.claude/skills
+for s in "$PWD"/.claude/skills/*/; do
+  ln -sfn "${s%/}" ~/.claude/skills/"$(basename "$s")"
+done
+
 # Success
 echo "pwfisher dotfiles installed"
