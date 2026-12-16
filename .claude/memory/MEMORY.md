@@ -39,4 +39,5 @@
 
 ## Reference
 - [Browser testing limits](chrome-emulation-ask-the-user.md) — emulation needs user; iframe trick
+- [UI review by browser](ui-review-by-browser.md) — drive the browser myself, not screenshots
 - [Claude plugin updates](reference-claude-plugin-updates.md) — marketplace update, plugin update, verify pin, restart; where config comes from
